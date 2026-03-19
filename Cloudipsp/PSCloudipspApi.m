@@ -601,7 +601,7 @@ PSLocalization *_localization;
        aDelegate:(id<PSApplePayCallbackDelegate>)delegate
 {
     PKPaymentRequest *paymentRequest = [[PKPaymentRequest alloc] init];
-    paymentRequest.countryCode = @"US";
+    paymentRequest.countryCode = @"GE";
     paymentRequest.supportedNetworks = @[PKPaymentNetworkVisa, PKPaymentNetworkMasterCard];
     paymentRequest.merchantCapabilities = PKMerchantCapability3DS;
     paymentRequest.merchantIdentifier = config.merchantId;
